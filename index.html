@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An AI student's personal study notes on networking and distributed computing.">
+  <title>Study notes · Networking and distributed computing</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <a class="brand" href="#main">Personal notebook</a>
+    <nav aria-label="Page sections"><a href="#interests">Interests</a><a href="#notes">Field notes</a></nav>
+  </header>
+  <main id="main">
+    <section class="intro" aria-labelledby="title">
+      <p class="course">CSI205TC / Networking and distributed computing</p>
+      <h1 id="title">How does a page<br>reach my screen?</h1>
+      <p class="lead">I study artificial intelligence. This notebook follows two questions I keep coming back to: how computers exchange information, and how they share a calculation.</p>
+    </section>
+    <section id="interests" class="interests" aria-labelledby="interests-title">
+      <h2 id="interests-title">My interests</h2>
+      <div><h3>Networks</h3><p>A browser gives me one address bar. Underneath it, names, routes and connections each tell a different part of the story.</p></div>
+      <div><h3>Distributed systems</h3><p>I’m interested in what happens between splitting a calculation into tasks and gathering the answers back together.</p></div>
+    </section>
+    <section id="notes" class="notes" aria-labelledby="notes-title">
+      <div><h2 id="notes-title">Field notes</h2><p class="aside">What to look for when opening this page.</p></div>
+      <dl>
+        <dt>Name lookup</dt><dd>DNS can return several addresses for one name. A cached answer may let the browser reuse an address.</dd>
+        <dt>Connection</dt><dd>A browser may use TCP and TLS, or QUIC over UDP for HTTP/3. The packet capture shows which transport was visible.</dd>
+        <dt>Page resources</dt><dd>The browser reads the HTML and requests its stylesheet. The Network panel can show each request and its response.</dd>
+      </dl>
+    </section>
+  </main>
+  <footer><span>Personal study notes</span><a href="#main">Back to top ↑</a></footer>
+</body>
+</html>

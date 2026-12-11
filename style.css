@@ -1,0 +1,43 @@
+:root {
+  color-scheme: light;
+  --paper: #faf9f5;
+  --ink: #222824;
+  --muted: #505b55;
+  --rule: #cbd0c8;
+  --accent: #345b47;
+  --serif: "Times New Roman", Times, serif;
+  --sans: Inter, "Segoe UI", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 1rem; }
+body { margin: 0 auto; max-width: 72rem; padding: 0 clamp(1.15rem, 5vw, 5rem); color: var(--ink); background: var(--paper); font: 1rem/1.55 var(--sans); }
+a { color: var(--accent); text-underline-offset: .24em; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.skip { position: absolute; top: .5rem; left: .5rem; padding: .5rem; background: white; transform: translateY(-160%); }
+.skip:focus { transform: none; }
+.mast, footer, nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.mast { min-height: 4.4rem; border-bottom: 1px solid var(--rule); padding: .7rem 0; }
+.brand { color: var(--ink); font: bold 1.25rem var(--serif); text-decoration: none; }
+nav, footer { font-size: .88rem; }
+nav { gap: 1.4rem; }
+.intro { padding: clamp(2.7rem, 6vw, 5.5rem) 0 clamp(2rem, 4vw, 3.1rem); }
+.course { margin: 0 0 1.1rem; color: var(--accent); font-size: .75rem; font-weight: 650; letter-spacing: .1em; text-transform: uppercase; }
+h1, h2, h3 { font-family: var(--serif); font-weight: normal; }
+h1 { margin: 0; font-size: clamp(2.7rem, 6.5vw, 5.8rem); line-height: .99; letter-spacing: -.047em; }
+.lead { max-width: 39rem; font-size: clamp(1rem, 1.6vw, 1.18rem); color: var(--muted); margin: 1.5rem 0 0; }
+h2 { margin: 0; font-size: 2rem; line-height: 1.15; }
+h3 { margin: 0; font-size: 1.45rem; line-height: 1.3; }
+.interests, .notes { border-top: 1px solid var(--rule); padding: 1.8rem 0; display: grid; gap: 1.6rem; }
+.interests { grid-template-columns: .85fr 1fr 1fr; }
+.interests p, .aside { margin: .55rem 0 0; color: var(--muted); }
+.notes { grid-template-columns: .85fr 2.08fr; }
+.aside { max-width: 14rem; font-size: .9rem; }
+dl { margin: 0; }
+dt { color: var(--accent); font-weight: 650; }
+dd { margin: .12rem 0 .85rem; color: var(--muted); }
+dd:last-child { margin-bottom: 0; }
+footer { border-top: 1px solid var(--rule); color: var(--muted); padding: 1rem 0 1.6rem; }
+@media (max-width: 44rem) {
+  .interests, .notes { grid-template-columns: 1fr; gap: 1.05rem; }
+  .aside { max-width: none; }
+}
