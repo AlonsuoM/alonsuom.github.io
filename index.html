@@ -1,38 +1,10 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="An AI student's personal study notes on networking and distributed computing.">
-  <title>Study notes · Networking and distributed computing</title>
-  <link rel="stylesheet" href="./style.css">
-</head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="mast">
-    <a class="brand" href="#main">Personal notebook</a>
-    <nav aria-label="Page sections"><a href="#interests">Interests</a><a href="#notes">Field notes</a></nav>
-  </header>
-  <main id="main">
-    <section class="intro" aria-labelledby="title">
-      <p class="course">CSI205TC / Networking and distributed computing</p>
-      <h1 id="title">How does a page<br>reach my screen?</h1>
-      <p class="lead">I study artificial intelligence. This notebook follows two questions I keep coming back to: how computers exchange information, and how they share a calculation.</p>
-    </section>
-    <section id="interests" class="interests" aria-labelledby="interests-title">
-      <h2 id="interests-title">My interests</h2>
-      <div><h3>Networks</h3><p>A browser gives me one address bar. Underneath it, names, routes and connections each tell a different part of the story.</p></div>
-      <div><h3>Distributed systems</h3><p>I’m interested in what happens between splitting a calculation into tasks and gathering the answers back together.</p></div>
-    </section>
-    <section id="notes" class="notes" aria-labelledby="notes-title">
-      <div><h2 id="notes-title">Field notes</h2><p class="aside">What to look for when opening this page.</p></div>
-      <dl>
-        <dt>Name lookup</dt><dd>DNS can return several addresses for one name. A cached answer may let the browser reuse an address.</dd>
-        <dt>Connection</dt><dd>A browser may use TCP and TLS, or QUIC over UDP for HTTP/3. The packet capture shows which transport was visible.</dd>
-        <dt>Page resources</dt><dd>The browser reads the HTML and requests its stylesheet. The Network panel can show each request and its response.</dd>
-      </dl>
-    </section>
-  </main>
-  <footer><span>Personal study notes</span><a href="#main">Back to top ↑</a></footer>
-</body>
-</html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AlonsuoM · Computing notes</title>
+<style>
+:root{color-scheme:light;--ink:#182729;--soft:#405556;--line:#c8d3ca;--accent:#176652;--paper:#f6f7f1}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 "DM Sans",Arial,sans-serif}a{color:var(--accent);text-underline-offset:4px}main,header,footer{max-width:1040px;padding:0 36px;margin:auto}header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}nav{display:flex;gap:24px}header a,nav a{color:var(--ink);font-size:.9rem}.brand{font-weight:750;text-decoration:none;font-size:1rem}.hero{padding:64px 0 40px;max-width:790px}.kicker{letter-spacing:.11em;text-transform:uppercase;color:var(--accent);font-size:.78rem;font-weight:700}h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400}h1{font-size:clamp(2.9rem,7vw,5.6rem);line-height:1.03;margin:.2em 0}.hero p{max-width:690px;color:var(--soft);font-size:1.15rem}h2{font-size:2rem;margin:12px 0}h3{font-size:1.45rem;margin:0 0 .4em}.projects{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);gap:28px}article{padding:22px 0}article p{margin:0;color:var(--soft)}footer{border-top:1px solid var(--line);padding-top:16px;padding-bottom:28px;margin-top:28px;font-size:.85rem}a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}@media(max-width:650px){main,header,footer{padding-left:20px;padding-right:20px}.hero{padding:36px 0 20px}.projects{grid-template-columns:1fr;gap:0}article+article{border-top:1px solid var(--line)}nav{gap:12px}}
+</style></head><body><header><a class="brand" href="#about">AlonsuoM</a><nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="https://github.com/AlonsuoM">GitHub profile</a></nav></header>
+<main><section id="about" class="hero"><div class="kicker">Artificial intelligence undergraduate</div><h1>Computing notes</h1><p>I study AI at Xi’an Jiaotong-Liverpool University. I use small experiments to understand how data moves across a network and what happens when a computation is split into parts.</p></section>
+<section id="projects" aria-labelledby="projects-title"><h2 id="projects-title">Selected experiments</h2><div class="projects"><article><h3>Streaming video</h3><p>I sent the same Motion JPEG clip over TCP and UDP and compared the frames that arrived with the packets recorded on the wire.</p></article><article><h3>Counting words</h3><p>I used a small Python word counter to trace the map and reduce operations, then compared Hadoop and Spark on a larger event corpus.</p></article><article><h3>Classifying measurements</h3><p>I trained a logistic regression in Spark and inspected the two cases it misclassified on a held-out set of 113 observations.</p></article></div></section></main><footer><a href="https://github.com/AlonsuoM">github.com/AlonsuoM</a></footer></body></html>
